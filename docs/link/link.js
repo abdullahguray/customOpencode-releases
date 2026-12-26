@@ -7,7 +7,7 @@ const at = (id) => document.getElementById(id);
 if (PAIRING.test(pairing)) {
   at("about").textContent = "Only if it is your own computer: it can then see and use this phone.";
   at("connect").href = `opencode-link://pair/${pairing}`;
-  at("steps").hidden = false;
+  at("pair").hidden = false;
   at("download").addEventListener("click", () => {
     navigator.clipboard?.writeText(pairing).then(() => { at("note").textContent = "After installing you can also just open the app and press Start."; }, () => {});
   });
